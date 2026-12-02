@@ -1,0 +1,1 @@
+export default function Logo(){return <a className="logo" href="#home" aria-label="CreatorBridge home"><span className="logo-mark"><i/><b/></span><span>CreatorBridge<small>Brands meet creators.</small></span></a>}
