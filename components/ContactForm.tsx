@@ -25,7 +25,7 @@ export default function ContactForm(){
    return;
   }
 
-  f.append('access_key','979368f0-2d8c-457d-a874-e99cbf2637e2');
+  f.append('access_key','6aacfdff-770f-448d-88dd-2ba303ed6da1');
   f.append('subject',`${kind} — ${name}`);
   f.append('from_name','CreatorBridge Website');
   f.append('inquiry_type',kind);
